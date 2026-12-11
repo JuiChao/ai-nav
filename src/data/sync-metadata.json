@@ -1,9 +1,9 @@
 {
-  "lastSyncDate": "2026-12-06T13:00:40.049Z",
-  "nextSyncDate": "2026-12-11T13:00:40.049Z",
+  "lastSyncDate": "2026-12-11T20:35:41.559Z",
+  "nextSyncDate": "2026-12-16T20:35:41.559Z",
   "syncIntervalDays": 5,
   "totalTools": 97,
-  "healthyCount": 94,
+  "healthyCount": 92,
   "featuredCount": 12,
   "verifiedModels": [
     "GPT-6 Astra / GPT-6.1 Sol / Luna",
@@ -23,6 +23,8 @@
   "unreachableUrls": [
     "Google Gemini (https://gemini.google.com)",
     "通义千问 (Qwen 3.8-Max) (https://tongyi.aliyun.com)",
+    "秘塔AI搜索 (https://metaso.cn)",
+    "WPS AI (https://ai.wps.cn)",
     "Tabnine (https://www.tabnine.com)"
   ],
   "lifecycleAudit": {
