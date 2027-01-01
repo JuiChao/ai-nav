@@ -1,9 +1,9 @@
 {
-  "lastSyncDate": "2026-12-31T12:00:11.244Z",
-  "nextSyncDate": "2027-01-05T12:00:11.244Z",
+  "lastSyncDate": "2027-01-01T12:19:55.570Z",
+  "nextSyncDate": "2027-01-06T12:19:55.570Z",
   "syncIntervalDays": 5,
   "totalTools": 97,
-  "healthyCount": 95,
+  "healthyCount": 94,
   "featuredCount": 12,
   "verifiedModels": [
     "GPT-6 Astra / GPT-6.1 Sol / Luna",
@@ -22,6 +22,7 @@
   "inspectedUrls": 97,
   "unreachableUrls": [
     "Google Gemini (https://gemini.google.com)",
+    "海螺AI (https://hailuoai.video)",
     "Tabnine (https://www.tabnine.com)"
   ],
   "lifecycleAudit": {
